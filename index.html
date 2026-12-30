@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projeto 90</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; background: #111; color: #fff; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+  .card { background: #1c1c1c; border-radius: 16px; padding: 32px 24px; max-width: 420px; width: 100%; text-align: center; }
+  h1 { font-size: 40px; margin-bottom: 8px; }
+  h1 span { color: #ffb300; }
+  p { color: #ccc; line-height: 1.5; margin-bottom: 24px; }
+  button { background: #ffb300; color: #111; border: none; border-radius: 12px; padding: 16px 24px; font-size: 18px; font-weight: bold; width: 100%; cursor: pointer; }
+  #msg { margin-top: 16px; color: #ffb300; font-weight: bold; min-height: 24px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Projeto <span>90</span></h1>
+    <p>Aplicativo de transformação corporal com programas personalizados de treinamento de 90 dias.</p>
+    <button onclick="comecar()">Começar agora</button>
+    <div id="msg"></div>
+  </div>
+<script>
+  function comecar() {
+    document.getElementById('msg').textContent = 'Dia 1 de 90. Vamos nessa!';
+  }
+</script>
+</body>
+</html>
